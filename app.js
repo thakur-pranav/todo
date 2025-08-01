@@ -12,4 +12,11 @@ btn.addEventListener("click", function(){
     item.appendChild(delBtn);
     ul.appendChild(item);
     inp.value = "";
-})
+});
+
+ul.addEventListener("click", function(event){
+    if(event.target.nodeName == "BUTTON") {
+        let listItem = event.target.parentElement;
+        listItem.remove();
+    }
+});
